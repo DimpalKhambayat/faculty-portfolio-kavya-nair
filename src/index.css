@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terracotta: #B86F52;
+  --color-terracotta-deep: #9A553A;
+  --color-cream: #F8F3EC;
+  --color-sage: #A5B49B;
+  --color-sage-soft: #E9EEE5;
+  --color-brown: #302B28;
+  --color-brown-muted: #5C544E;
+  --color-surface: #FFFFFF;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-brown);
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #9A553A;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.editorial-fade-in {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1), transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.editorial-fade-in.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
