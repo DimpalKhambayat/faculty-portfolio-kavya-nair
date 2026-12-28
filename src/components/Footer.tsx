@@ -22,36 +22,21 @@ export function Footer({ onNavigate }: FooterProps) {
 
           <div className="md:col-span-4 space-y-3">
             <h3 className="text-sm font-semibold text-[#FFFFFF]">
-              Project Attribution
+              Institutional Credit
             </h3>
-            <div className="space-y-2.5 text-sm text-[#F8F3EC]/85">
-              <p>
-                <span className="text-[#A5B49B]">Developed by:</span> Dimpal Khambayat
+            <div className="space-y-2 text-sm text-[#F8F3EC]/85">
+              <a
+                href="https://dypcoeiincubationcentre.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-[#FFFFFF] underline decoration-[#B86F52] underline-offset-4 hover:text-[#A5B49B] transition-colors"
+              >
+                <span>Designed by Incubation Center, DYPCOEI</span>
+                <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+              </a>
+              <p className="text-xs text-[#F8F3EC]/65 leading-relaxed">
+                Educational incubation faculty portfolio showcase.
               </p>
-              <div>
-                <p className="text-[#A5B49B] text-xs mb-0.5">Personal Portfolio</p>
-                <a
-                  href="https://dimpalkhambayat.github.io/dimpal-portfolio-website/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-[#FFFFFF] underline decoration-[#B86F52] underline-offset-4 hover:text-[#A5B49B] transition-colors break-all"
-                >
-                  <span>dimpalkhambayat.github.io/dimpal-portfolio-website</span>
-                  <ExternalLink className="w-3.5 h-3.5 shrink-0" />
-                </a>
-              </div>
-              <div>
-                <p className="text-[#A5B49B] text-xs mb-0.5">Incubation Centre</p>
-                <a
-                  href="https://dypcoeiincubationcentre.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-[#FFFFFF] underline decoration-[#B86F52] underline-offset-4 hover:text-[#A5B49B] transition-colors"
-                >
-                  <span>DYPCOEI Incubation Centre</span>
-                  <ExternalLink className="w-3.5 h-3.5 shrink-0" />
-                </a>
-              </div>
             </div>
           </div>
 
@@ -83,8 +68,7 @@ export function Footer({ onNavigate }: FooterProps) {
               incubation assignment. All profile details are illustrative.
             </p>
             <p className="text-xs text-[#F8F3EC]/65">
-              © 2026 Ms. Kavya Nair · Illustrative Faculty Portfolio. Developed by Dimpal
-              Khambayat.
+              © 2026 Ms. Kavya Nair · Portfolio.
             </p>
           </div>
 

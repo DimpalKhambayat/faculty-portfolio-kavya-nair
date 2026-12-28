@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AboutSection } from './components/AboutSection';
+import { BackToTop } from './components/BackToTop';
 import { ContactSection } from './components/ContactSection';
 import { ExpertiseSection } from './components/ExpertiseSection';
 import { Footer } from './components/Footer';
@@ -71,6 +72,7 @@ export default function App() {
       </main>
 
       <Footer onNavigate={handleNavigate} />
+      <BackToTop />
     </div>
   );
 }

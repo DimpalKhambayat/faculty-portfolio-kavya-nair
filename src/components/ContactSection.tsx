@@ -173,8 +173,8 @@ export function ContactSection() {
                   className="text-xs sm:text-[13px] text-[#5C544E] bg-[#F8F3EC] rounded-xl p-3.5 border border-[#302B28]/10 leading-relaxed"
                 >
                   Because Ms. Kavya Nair is a fictional faculty persona, no live LinkedIn
-                  account is attached. All portfolio developer links are provided in the
-                  footer below.
+                  account is attached. Institutional attribution is provided in the footer
+                  below.
                 </p>
               )}
             </div>
